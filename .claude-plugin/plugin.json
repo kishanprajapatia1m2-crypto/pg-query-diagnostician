@@ -1,1 +1,4 @@
-
+{
+    "name": "pg-query-diagnostician",
+    "description": "Expert-level PostgreSQL/Supabase performance diagnostician. Use whenever a query is slow, an index isn't being used, EXPLAIN ANALYZE output needs interpreting, a materialized view refresh is stalling or blocking, an upsert throws a duplicate key/constraint violation, pg_cron jobs are timing out or silently not running, or a Retool/n8n query returns different row counts than raw SQL. Trigger this proactively any time the user pastes an EXPLAIN plan, a Postgres error message, a slow query, or desc"
+}
